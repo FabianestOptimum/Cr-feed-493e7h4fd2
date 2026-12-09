@@ -1,0 +1,68 @@
+{
+    "version": "4.0",
+    "generated_at": "2026-12-09T03:45:03+00:00",
+    "generated_at_local": "2026-12-09 04:45",
+    "schedule": "dagelijks rond 05:45",
+    "window_hours": 168,
+    "sources_checked": 8,
+    "sources_reached": 8,
+    "new_this_run": 0,
+    "match_count": 3,
+    "strong_count": 1,
+    "theft_count": 0,
+    "reddit_status": "gestopt: Reddit beeindigde RSS op 13 november 2026; sinds 18 november kwam geen subreddit meer door. Reddit-items die nog in de lijst staan zijn van voor die datum en vallen vanzelf uit het venster.",
+    "engagement": {
+        "user": "Fab_crypto_recovers",
+        "status": "niet meer te volgen: het script las de eigen reacties via Reddits RSS, en die bestaat niet meer sinds 13 november 2026",
+        "tracked": 0,
+        "comments": []
+    },
+    "source_status": {
+        "bitcoin.stackexchange": "geen match binnen venster (1 items binnen venster bekeken) - -0u geleden",
+        "bitcoin.stackexchange.nieuw": "ok - 2 matches (13 items binnen venster bekeken) - -0u geleden",
+        "ethereum.stackexchange": "geen match binnen venster (12 items binnen venster bekeken) - -0u geleden",
+        "monero.stackexchange": "geen match binnen venster (11 items binnen venster bekeken) - -0u geleden",
+        "github.electrum": "geen match binnen venster (6 items binnen venster bekeken) - -0u geleden",
+        "github.bitcoin-core": "geen match binnen venster (5 items binnen venster bekeken) - -0u geleden",
+        "github.metamask": "geen match binnen venster (2 items binnen venster bekeken) - -0u geleden",
+        "github.trezor-suite": "geen match binnen venster (17 items binnen venster bekeken) - -0u geleden"
+    },
+    "items": [
+        {
+            "title": "Recover Electron wallet with bad seed phrase",
+            "url": "https://bitcoin.stackexchange.com/questions/57990/recover-electron-wallet-with-bad-seed-phrase",
+            "source": "Bitcoin Stack Exchange",
+            "region": "unknown",
+            "strong": true,
+            "scope": "lost_access",
+            "scope_reason": "",
+            "last_activity": "2026-12-06 16:04 UTC",
+            "age_hours": 59.7,
+            "age_days": 2.5
+        },
+        {
+            "title": "Pitfalls of absolute CLTV (after()) vs relative CSV timelocks for inheritance?",
+            "url": "https://bitcoin.stackexchange.com/questions/132211/pitfalls-of-absolute-cltv-after-vs-relative-csv-timelocks-for-inheritance",
+            "source": "Bitcoin Stack Exchange",
+            "region": "unknown",
+            "strong": false,
+            "scope": "lost_access",
+            "scope_reason": "",
+            "last_activity": "2026-12-06 16:10 UTC",
+            "age_hours": 59.6,
+            "age_days": 2.5
+        },
+        {
+            "title": "Trezor One Not Detected When Connected After Trezor Suite Has Started",
+            "url": "https://github.com/trezor/trezor-suite/issues/36012",
+            "source": "GitHub Trezor Suite",
+            "region": "unknown",
+            "strong": false,
+            "scope": "lost_access",
+            "scope_reason": "",
+            "last_activity": "2026-12-04 16:12 UTC",
+            "age_hours": 107.5,
+            "age_days": 4.5
+        }
+    ]
+}
